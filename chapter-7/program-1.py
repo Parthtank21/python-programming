@@ -1,0 +1,5 @@
+f = open("chapter-7/test.txt", "w+")
+f.write("ABC")
+data = f.read()
+print(data)
+f.close()
